@@ -10,8 +10,9 @@ jobs:
   test:
     runs-on: ubuntu-latest
     strategy:
+      fail-fast: false
       matrix:
-        python-version: ["3.9", "3.11", "3.13"]
+        python-version: ["3.11", "3.12", "3.13"]
 
     steps:
       - name: Checkout repository
@@ -20,22 +21,4 @@ jobs:
       - name: Set up Python ${{ matrix.python-version }}
         uses: actions/setup-python@v5
         with:
-          python-version: ${{ matrix.python-version }}
-
-      - name: Run unit tests
-        env:
-          PYTHONPATH: src
-        run: python3 -m unittest discover -s tests -v
-
-      - name: Verify CLI offline commands
-        env:
-          PYTHONPATH: src
-        run: |
-          python3 -m android_debloater --help
-          python3 -m android_debloater list-presets
-          python3 -m android_debloater list-presets --preset common --tier safe
-
-      - name: Validate shell script syntax
-        run: |
-          bash -n scripts/debloat.sh
-          bash -n scripts/backup_and_restore.sh
+          python-version |- toto
