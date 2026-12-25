@@ -1,0 +1,104 @@
+{
+  "preset": "carriers_partners",
+  "title": "Carrier & Mobile Ad Network Bloat",
+  "oem": ["carrier", "all"],
+  "description": "Carrier preloads, Mobile Services Managers (AppCloud/Digital Turbine), and sponsored app installers.",
+  "packages": [
+    {
+      "id": "com.digitalturbine.android.appinstaller",
+      "name": "Digital Turbine App Installer",
+      "category": "Carrier/Partner",
+      "tier": "safe",
+      "does": "Carrier/OEM adware installer that silently installs promoted apps.",
+      "breaks": "Nothing; stops automatic carrier bloat installs."
+    },
+    {
+      "id": "com.dti.att",
+      "name": "AT&T Mobile Services Manager",
+      "category": "Carrier/Partner",
+      "tier": "safe",
+      "does": "AT&T Digital Turbine app recommendation and installer daemon.",
+      "breaks": "Stops AT&T sponsored app pushes."
+    },
+    {
+      "id": "com.att.dh",
+      "name": "AT&T Device Help",
+      "category": "Carrier/Partner",
+      "tier": "safe",
+      "does": "Preinstalled AT&T diagnostic/support app.",
+      "breaks": "Nothing."
+    },
+    {
+      "id": "com.att.myWireless",
+      "name": "myAT&T (Preinstalled)",
+      "category": "Carrier/Partner",
+      "tier": "recommended",
+      "does": "AT&T carrier billing and account management app.",
+      "breaks": "Reinstallable from Play Store if you manage an AT&T account."
+    },
+    {
+      "id": "com.verizon.mips.services",
+      "name": "Verizon App Manager",
+      "category": "Carrier/Partner",
+      "tier": "safe",
+      "does": "Verizon background service that promotes and installs partner apps.",
+      "breaks": "Stops Verizon partner app pushes."
+    },
+    {
+      "id": "com.vzw.hss.myverizon",
+      "name": "My Verizon (Preinstalled)",
+      "category": "Carrier/Partner",
+      "tier": "recommended",
+      "does": "Verizon account management app.",
+      "breaks": "Reinstallable from Play Store if needed."
+    },
+    {
+      "id": "com.tmobile.pr.adapt",
+      "name": "T-Mobile AppSelector",
+      "category": "Carrier/Partner",
+      "tier": "safe",
+      "does": "T-Mobile bloatware promoter/installer daemon.",
+      "breaks": "Stops T-Mobile app installation prompts."
+    },
+    {
+      "id": "com.tmobile.echolocate",
+      "name": "T-Mobile Diagnostic / EchoLocate",
+      "category": "Trackers/Telemetry",
+      "tier": "safe",
+      "does": "Background carrier network diagnostic telemetry collector.",
+      "breaks": "Stops T-Mobile diagnostic pings; cellular voice/data are unaffected."
+    },
+    {
+      "id": "com.tmobile.pr.mytmobile",
+      "name": "T-Mobile / T-Life (Preinstalled)",
+      "category": "Carrier/Partner",
+      "tier": "recommended",
+      "does": "T-Mobile account and rewards app.",
+      "breaks": "Reinstallable from Play Store if needed."
+    },
+    {
+      "id": "com.orange.aura.oobe",
+      "name": "Orange AppCloud (OOBE)",
+      "category": "Carrier/Partner",
+      "tier": "safe",
+      "does": "Carrier setup wizard that pushes sponsored apps.",
+      "breaks": "Stops Orange AppCloud bloatware recommendations."
+    },
+    {
+      "id": "com.ironsource.appcloud.oobe.hutchison",
+      "name": "ironSource AppCloud",
+      "category": "Carrier/Partner",
+      "tier": "safe",
+      "does": "ironSource carrier/OEM ad-sponsored app installer.",
+      "breaks": "Stops AppCloud sponsored app installs."
+    },
+    {
+      "id": "com.vodafone.vodafone360updates",
+      "name": "Vodafone Updates",
+      "category": "Carrier/Partner",
+      "tier": "safe",
+      "does": "Vodafone partner app promotion/updater stub.",
+      "breaks": "Stops Vodafone app pushes."
+    }
+  ]
+}

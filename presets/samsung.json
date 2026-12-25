@@ -1,0 +1,224 @@
+{
+  "preset": "samsung",
+  "title": "Samsung One UI Debloat",
+  "oem": ["samsung"],
+  "description": "Bixby, AR Zone/Emoji, Samsung Free, Gaming Hub, customization telemetry, and duplicate Samsung apps for Galaxy devices.",
+  "packages": [
+    {
+      "id": "com.samsung.android.bixby.agent",
+      "name": "Bixby Voice",
+      "category": "Bloatware",
+      "tier": "safe",
+      "does": "Samsung's Bixby voice assistant core agent.",
+      "breaks": "Disables Bixby Voice assistant; Google Assistant or Gemini remain unaffected."
+    },
+    {
+      "id": "com.samsung.android.bixby.wakeup",
+      "name": "Bixby Voice Wakeup",
+      "category": "Bloatware",
+      "tier": "safe",
+      "does": "Always-listening 'Hi Bixby' hotword wake detector.",
+      "breaks": "Stops 'Hi Bixby' voice activation."
+    },
+    {
+      "id": "com.samsung.android.bixbyvision.framework",
+      "name": "Bixby Vision Framework",
+      "category": "Bloatware",
+      "tier": "safe",
+      "does": "Visual object/shopping recognition plugin inside Samsung Camera/Gallery.",
+      "breaks": "Removes Bixby Vision button inside Camera/Gallery; normal camera works fine."
+    },
+    {
+      "id": "com.samsung.android.app.spage",
+      "name": "Samsung Free / Samsung News",
+      "category": "Ads",
+      "tier": "safe",
+      "does": "Leftmost home screen feed showing news, podcasts, and casual games.",
+      "breaks": "Removes Samsung Free swipe-left page on One UI Home."
+    },
+    {
+      "id": "com.samsung.android.rubin.app",
+      "name": "Samsung Customization Service",
+      "category": "Trackers/Telemetry",
+      "tier": "safe",
+      "does": "Collects behavioral patterns across Samsung apps for personalized ads and tips.",
+      "breaks": "Stops Customization Service tracking; normal device features keep working."
+    },
+    {
+      "id": "com.samsung.android.da.daagent",
+      "name": "Samsung Dual Messenger / Analytics Agent",
+      "category": "Trackers/Telemetry",
+      "tier": "safe",
+      "does": "Samsung diagnostic and data analytics collection agent.",
+      "breaks": "Stops background diagnostic telemetry."
+    },
+    {
+      "id": "com.samsung.android.arzone",
+      "name": "AR Zone",
+      "category": "Bloatware",
+      "tier": "safe",
+      "does": "Samsung augmented reality camera hub (AR Doodle, Quick Measure, AR Emoji).",
+      "breaks": "Removes AR Zone app and AR camera gimmicks; standard camera works normally."
+    },
+    {
+      "id": "com.samsung.android.aremoji",
+      "name": "AR Emoji",
+      "category": "Bloatware",
+      "tier": "safe",
+      "does": "3D animated avatar creator for Samsung Camera.",
+      "breaks": "Removes AR Emoji avatars."
+    },
+    {
+      "id": "com.samsung.android.aremojieditor",
+      "name": "AR Emoji Editor",
+      "category": "Bloatware",
+      "tier": "safe",
+      "does": "Customization editor for Samsung AR Emoji.",
+      "breaks": "Removes AR Emoji editing."
+    },
+    {
+      "id": "com.samsung.android.livestickers",
+      "name": "DECO PIC",
+      "category": "Bloatware",
+      "tier": "safe",
+      "does": "Camera sticker and frame overlay app.",
+      "breaks": "Removes DECO PIC camera stickers."
+    },
+    {
+      "id": "com.samsung.android.ardrawing",
+      "name": "AR Doodle",
+      "category": "Bloatware",
+      "tier": "safe",
+      "does": "AR drawing overlay inside Samsung Camera.",
+      "breaks": "Removes AR Doodle camera mode."
+    },
+    {
+      "id": "com.samsung.android.kidsinstaller",
+      "name": "Samsung Kids Installer",
+      "category": "Bloatware",
+      "tier": "safe",
+      "does": "Quick Settings tile/installer stub for Samsung Kids parental mode.",
+      "breaks": "Removes Samsung Kids installer unless you actively use Samsung Kids."
+    },
+    {
+      "id": "com.samsung.android.app.tips",
+      "name": "Samsung Tips",
+      "category": "Bloatware",
+      "tier": "safe",
+      "does": "One UI onboarding tips and promotional feature cards.",
+      "breaks": "Removes Tips section in Settings."
+    },
+    {
+      "id": "com.samsung.sree",
+      "name": "Samsung Global Goals",
+      "category": "Ads",
+      "tier": "safe",
+      "does": "Ad-funded charity and lockscreen ad banner app.",
+      "breaks": "Removes Samsung Global Goals app."
+    },
+    {
+      "id": "com.samsung.android.mateagent",
+      "name": "Samsung Galaxy Friends",
+      "category": "Carrier/Partner",
+      "tier": "safe",
+      "does": "NFC accessory theme/wallpaper downloader for partner cases.",
+      "breaks": "Stops automatic theme promos when attaching branded Samsung NFC cases."
+    },
+    {
+      "id": "com.samsung.android.game.gamehome",
+      "name": "Samsung Gaming Hub (Game Launcher)",
+      "category": "Bloatware",
+      "tier": "recommended",
+      "does": "Groups installed games and promotes instant cloud games/ads.",
+      "breaks": "Games appear in the regular app drawer instead of Gaming Hub."
+    },
+    {
+      "id": "com.samsung.android.game.gametools",
+      "name": "Samsung Game Booster",
+      "category": "Bloatware",
+      "tier": "recommended",
+      "does": "In-game floating shortcut overlay and screen recording tools.",
+      "breaks": "Removes Game Booster floating controls during games."
+    },
+    {
+      "id": "com.samsung.android.game.gos",
+      "name": "Samsung Game Optimizing Service (GOS)",
+      "category": "Trackers/Telemetry",
+      "tier": "recommended",
+      "does": "Background service throttling CPU/GPU performance in games.",
+      "breaks": "Disables GOS thermal/performance profiles; note newer One UI may protect or re-enable it."
+    },
+    {
+      "id": "com.sec.android.app.sbrowser",
+      "name": "Samsung Internet Browser",
+      "category": "Duplicate Apps",
+      "tier": "recommended",
+      "does": "Preinstalled Samsung web browser.",
+      "breaks": "Removes Samsung Internet; install Chrome, Firefox, or Brave as your browser."
+    },
+    {
+      "id": "com.samsung.android.oneconnect",
+      "name": "SmartThings",
+      "category": "Bloatware",
+      "tier": "recommended",
+      "does": "Samsung IoT/smart home hub and Galaxy Buds/Tag pairing helper.",
+      "breaks": "Breaks SmartThings smart home controls and Galaxy SmartTag tracking if used."
+    },
+    {
+      "id": "com.samsung.android.mdx",
+      "name": "Link to Windows Service",
+      "category": "Carrier/Partner",
+      "tier": "recommended",
+      "does": "Samsung-integrated Microsoft Phone Link service.",
+      "breaks": "Breaks Windows Phone Link integration if used."
+    },
+    {
+      "id": "com.samsung.android.app.watchmanagerstub",
+      "name": "Galaxy Wearable Stub",
+      "category": "Bloatware",
+      "tier": "recommended",
+      "does": "Background stub prompting installation of Galaxy Wearable for Samsung watches/buds.",
+      "breaks": "Install Galaxy Wearable manually from Play Store if you later pair a Galaxy Watch."
+    },
+    {
+      "id": "com.samsung.android.forest",
+      "name": "Samsung Digital Wellbeing",
+      "category": "Bloatware",
+      "tier": "recommended",
+      "does": "Screen time tracker and parental controls for One UI.",
+      "breaks": "Removes Digital Wellbeing screen-time dashboard in Settings."
+    },
+    {
+      "id": "com.samsung.android.scloud",
+      "name": "Samsung Cloud",
+      "category": "Bloatware",
+      "tier": "advanced",
+      "does": "Samsung account cloud backup and sync engine.",
+      "breaks": "Breaks Samsung Cloud settings backup and Samsung Notes/Gallery cloud sync."
+    },
+    {
+      "id": "com.sec.android.app.samsungapps",
+      "name": "Galaxy Store",
+      "category": "Duplicate Apps",
+      "tier": "advanced",
+      "does": "Samsung's proprietary app store.",
+      "breaks": "Stock Samsung apps, Good Lock modules, and Samsung themes will no longer auto-update."
+    },
+    {
+      "id": "com.samsung.android.spay",
+      "name": "Samsung Wallet / Pay",
+      "category": "Duplicate Apps",
+      "tier": "advanced",
+      "does": "Samsung NFC payment and digital pass wallet.",
+      "breaks": "Breaks Samsung Pay/Wallet if you use it instead of Google Wallet."
+    },
+    {
+      "id": "com.samsung.android.samsungpass",
+      "name": "Samsung Pass",
+      "category": "Duplicate Apps",
+      "tier": "advanced",
+      "does": "Biometric password autofill backed by Samsung Knox.",
+      "breaks": "Breaks Samsung Pass autofill in Samsung Internet and apps."
+    }
+  ]
+}

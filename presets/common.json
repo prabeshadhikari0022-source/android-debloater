@@ -1,0 +1,248 @@
+{
+  "preset": "common",
+  "title": "Common Android, Meta & Partner Bloat",
+  "oem": ["generic", "all"],
+  "description": "Preinstalled partner app installers, diagnostic traces, factory test shims, and third-party promotional apps common across many Android phones.",
+  "packages": [
+    {
+      "id": "com.facebook.appmanager",
+      "name": "Meta App Manager",
+      "category": "Carrier/Partner",
+      "tier": "safe",
+      "does": "Privileged background updater used by Meta to update Facebook apps outside Google Play.",
+      "breaks": "Nothing; Facebook, Instagram, and Messenger update normally via Google Play Store."
+    },
+    {
+      "id": "com.facebook.services",
+      "name": "Meta Services",
+      "category": "Trackers/Telemetry",
+      "tier": "safe",
+      "does": "Persistent background Meta service providing telemetry and system-level hooks.",
+      "breaks": "Nothing for normal usage; user-installed Facebook/Messenger apps continue working."
+    },
+    {
+      "id": "com.facebook.system",
+      "name": "Meta App Installer",
+      "category": "Carrier/Partner",
+      "tier": "safe",
+      "does": "System stub used to install or prompt installation of Meta apps.",
+      "breaks": "Nothing; stops system-level Meta install stubs."
+    },
+    {
+      "id": "com.facebook.katana",
+      "name": "Facebook (Preinstalled)",
+      "category": "Bloatware",
+      "tier": "recommended",
+      "does": "Preinstalled Facebook social media client.",
+      "breaks": "Removes Facebook app; reinstallable anytime from Google Play Store."
+    },
+    {
+      "id": "com.facebook.orca",
+      "name": "Facebook Messenger (Preinstalled)",
+      "category": "Bloatware",
+      "tier": "recommended",
+      "does": "Preinstalled Facebook Messenger client.",
+      "breaks": "Removes Messenger app; reinstallable anytime from Google Play Store."
+    },
+    {
+      "id": "com.android.providers.partnerbookmarks",
+      "name": "Partner Bookmarks Provider",
+      "category": "Carrier/Partner",
+      "tier": "safe",
+      "does": "Injects OEM or carrier promotional bookmarks into Chrome.",
+      "breaks": "Removes preloaded partner bookmarks; your personal bookmarks are unaffected."
+    },
+    {
+      "id": "com.android.email.partnerprovider",
+      "name": "Email Partner Provider",
+      "category": "Carrier/Partner",
+      "tier": "safe",
+      "does": "Injects carrier/OEM default email configuration and promotional signatures.",
+      "breaks": "Nothing; Gmail and third-party email apps continue working normally."
+    },
+    {
+      "id": "com.android.bookmarkprovider",
+      "name": "Bookmark Provider",
+      "category": "Bloatware",
+      "tier": "safe",
+      "does": "Legacy AOSP bookmark storage provider for stock/OEM browsers.",
+      "breaks": "Only affects legacy stock browser bookmark sync; Chrome uses Google Sync."
+    },
+    {
+      "id": "com.android.dreams.basic",
+      "name": "Basic Daydreams",
+      "category": "Bloatware",
+      "tier": "safe",
+      "does": "Legacy Android screensaver module while docked or charging.",
+      "breaks": "Removes basic screensaver option in Display settings."
+    },
+    {
+      "id": "com.android.dreams.phototable",
+      "name": "Photo Screensavers",
+      "category": "Bloatware",
+      "tier": "safe",
+      "does": "Legacy photo table screensaver while docked or charging.",
+      "breaks": "Removes photo screensaver option in Display settings."
+    },
+    {
+      "id": "com.android.egg",
+      "name": "Android Easter Egg",
+      "category": "Bloatware",
+      "tier": "safe",
+      "does": "Hidden Android version easter egg mini-game triggered from About Phone.",
+      "breaks": "Tapping the Android version repeatedly will no longer launch the easter egg."
+    },
+    {
+      "id": "com.android.traceur",
+      "name": "System Tracing",
+      "category": "Trackers/Telemetry",
+      "tier": "safe",
+      "does": "Developer Perfetto system trace capture utility.",
+      "breaks": "Removes Developer Options > System Tracing tool; only used by kernel/app developers."
+    },
+    {
+      "id": "com.android.cts.ctsshim",
+      "name": "CTS Shim",
+      "category": "Bloatware",
+      "tier": "safe",
+      "does": "Factory Compatibility Test Suite placeholder APK.",
+      "breaks": "Nothing; only used during factory Android compliance testing."
+    },
+    {
+      "id": "com.android.cts.priv.ctsshim",
+      "name": "CTS Privileged Shim",
+      "category": "Bloatware",
+      "tier": "safe",
+      "does": "Factory privileged Compatibility Test Suite placeholder APK.",
+      "breaks": "Nothing; only used during factory Android compliance testing."
+    },
+    {
+      "id": "com.android.hotwordenrollment.okgoogle",
+      "name": "OK Google Enrollment",
+      "category": "Duplicate Apps",
+      "tier": "advanced",
+      "does": "Voice model training for hands-free 'Hey Google' hotword detection.",
+      "breaks": "Disables hands-free 'Hey Google' wake word; manual Assistant button still works."
+    },
+    {
+      "id": "com.android.hotwordenrollment.xgoogle",
+      "name": "X Google Enrollment",
+      "category": "Duplicate Apps",
+      "tier": "advanced",
+      "does": "Secondary hotword DSP enrollment helper for Google Assistant.",
+      "breaks": "Disables hands-free 'Hey Google' wake word detection."
+    },
+    {
+      "id": "com.android.printspooler",
+      "name": "Print Spooler",
+      "category": "Bloatware",
+      "tier": "advanced",
+      "does": "Android system print service and print preview dialog.",
+      "breaks": "Breaks printing and 'Save as PDF' from the system print menu."
+    },
+    {
+      "id": "com.android.bips",
+      "name": "Default Print Service",
+      "category": "Bloatware",
+      "tier": "advanced",
+      "does": "Built-in Wi-Fi Direct / Mopria printer discovery service.",
+      "breaks": "Disables built-in wireless printer discovery without third-party print plugins."
+    },
+    {
+      "id": "com.amazon.appmanager",
+      "name": "Amazon App Manager",
+      "category": "Carrier/Partner",
+      "tier": "safe",
+      "does": "Preinstalled Amazon partner updater/installer service.",
+      "breaks": "Nothing; Amazon Shopping updates normally via Google Play if installed."
+    },
+    {
+      "id": "com.amazon.mShop.android.shopping",
+      "name": "Amazon Shopping (Preinstalled)",
+      "category": "Carrier/Partner",
+      "tier": "recommended",
+      "does": "Preinstalled Amazon retail app.",
+      "breaks": "Removes Amazon Shopping; reinstallable from Google Play Store."
+    },
+    {
+      "id": "com.netflix.partner.activation",
+      "name": "Netflix Partner Activation",
+      "category": "Carrier/Partner",
+      "tier": "safe",
+      "does": "Preinstalled partner activation/attribution stub for Netflix.",
+      "breaks": "Nothing; the Netflix app from Play Store works normally without it."
+    },
+    {
+      "id": "com.netflix.mediaclient",
+      "name": "Netflix (Preinstalled)",
+      "category": "Carrier/Partner",
+      "tier": "recommended",
+      "does": "Preinstalled Netflix streaming client.",
+      "breaks": "Removes Netflix; reinstallable from Google Play Store."
+    },
+    {
+      "id": "com.microsoft.appmanager",
+      "name": "Your Phone Companion / Link to Windows Stub",
+      "category": "Carrier/Partner",
+      "tier": "recommended",
+      "does": "Preinstalled Microsoft Link to Windows partner bridge.",
+      "breaks": "Breaks Link to Windows PC pairing if you actively use it."
+    },
+    {
+      "id": "com.microsoft.skydrive",
+      "name": "Microsoft OneDrive (Preinstalled)",
+      "category": "Carrier/Partner",
+      "tier": "recommended",
+      "does": "Preinstalled Microsoft OneDrive cloud storage client.",
+      "breaks": "Removes OneDrive sync/app; reinstallable from Google Play Store."
+    },
+    {
+      "id": "com.linkedin.android",
+      "name": "LinkedIn (Preinstalled)",
+      "category": "Carrier/Partner",
+      "tier": "recommended",
+      "does": "Preinstalled LinkedIn app bundled by OEMs.",
+      "breaks": "Removes LinkedIn; reinstallable from Google Play Store."
+    },
+    {
+      "id": "com.spotify.music",
+      "name": "Spotify (Preinstalled)",
+      "category": "Carrier/Partner",
+      "tier": "recommended",
+      "does": "Preinstalled Spotify music streaming client.",
+      "breaks": "Removes Spotify; reinstallable from Google Play Store."
+    },
+    {
+      "id": "com.booking",
+      "name": "Booking.com (Preinstalled)",
+      "category": "Carrier/Partner",
+      "tier": "safe",
+      "does": "Preinstalled Booking.com promotional travel app.",
+      "breaks": "Nothing; reinstallable from Google Play Store."
+    },
+    {
+      "id": "com.king.candycrushsaga",
+      "name": "Candy Crush Saga (Preinstalled)",
+      "category": "Bloatware",
+      "tier": "safe",
+      "does": "Preinstalled promotional game.",
+      "breaks": "Nothing; reinstallable from Google Play Store."
+    },
+    {
+      "id": "com.glance.internet",
+      "name": "Glance Lockscreen Ads",
+      "category": "Ads",
+      "tier": "safe",
+      "does": "Ad-supported lockscreen news, games, and wallpaper carousel.",
+      "breaks": "Stops Glance lockscreen ads and recommendations; normal lockscreen remains."
+    },
+    {
+      "id": "com.glance.lockscreenM",
+      "name": "Glance Lockscreen",
+      "category": "Ads",
+      "tier": "safe",
+      "does": "Lockscreen news and sponsored content feed.",
+      "breaks": "Removes Glance lockscreen feed while keeping standard lockscreen intact."
+    }
+  ]
+}

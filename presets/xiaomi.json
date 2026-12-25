@@ -1,0 +1,184 @@
+{
+  "preset": "xiaomi",
+  "title": "Xiaomi / Redmi / POCO (MIUI & HyperOS) Debloat",
+  "oem": ["xiaomi", "redmi", "poco"],
+  "description": "MIUI/HyperOS system ads (MSA), telemetry daemons, GetApps, Wallpaper Carousel, and duplicate OEM media/browser apps.",
+  "packages": [
+    {
+      "id": "com.miui.msa.global",
+      "name": "MIUI System Ads (MSA)",
+      "category": "Ads",
+      "tier": "safe",
+      "does": "Ad serving daemon responsible for banner/popup ads across MIUI/HyperOS system apps.",
+      "breaks": "Stops built-in MIUI system app advertisements; zero negative impact."
+    },
+    {
+      "id": "com.miui.analytics",
+      "name": "MIUI Analytics",
+      "category": "Trackers/Telemetry",
+      "tier": "safe",
+      "does": "Collects device usage telemetry and ad attribution metrics for Xiaomi.",
+      "breaks": "Stops Xiaomi analytics reporting; core OS operates normally."
+    },
+    {
+      "id": "com.miui.daemon",
+      "name": "MIUI Daemon",
+      "category": "Trackers/Telemetry",
+      "tier": "safe",
+      "does": "Background statistics and hardware/app usage telemetry daemon.",
+      "breaks": "Stops MIUI Daemon background telemetry."
+    },
+    {
+      "id": "com.miui.miservice",
+      "name": "Services & Feedback",
+      "category": "Trackers/Telemetry",
+      "tier": "safe",
+      "does": "Xiaomi user feedback and diagnostic log submission app.",
+      "breaks": "Removes Services & Feedback entry in Settings."
+    },
+    {
+      "id": "com.miui.bugreport",
+      "name": "Mi Bug Report",
+      "category": "Trackers/Telemetry",
+      "tier": "safe",
+      "does": "Collects and uploads crash dumps to Xiaomi servers.",
+      "breaks": "Stops automated Xiaomi bug report uploads."
+    },
+    {
+      "id": "com.miui.hybrid",
+      "name": "Quick Apps (Hybrid)",
+      "category": "Ads",
+      "tier": "safe",
+      "does": "Instant-run web app framework often abused for ad redirects in MIUI.",
+      "breaks": "Stops Xiaomi Quick Apps instant links; regular Play Store apps work normally."
+    },
+    {
+      "id": "com.miui.hybrid.accessory",
+      "name": "Quick Apps Service Framework",
+      "category": "Ads",
+      "tier": "safe",
+      "does": "Companion background service for Xiaomi Quick Apps.",
+      "breaks": "Nothing once Quick Apps is removed."
+    },
+    {
+      "id": "com.miui.android.fashiongallery",
+      "name": "Wallpaper Carousel (Glance)",
+      "category": "Ads",
+      "tier": "safe",
+      "does": "Lockscreen rotating wallpaper feed with sponsored articles and ads.",
+      "breaks": "Removes lockscreen Wallpaper Carousel ads; your static wallpaper remains."
+    },
+    {
+      "id": "com.miui.yellowpage",
+      "name": "Yellow Pages",
+      "category": "Carrier/Partner",
+      "tier": "safe",
+      "does": "Xiaomi caller-ID business directory integration.",
+      "breaks": "Removes Xiaomi Yellow Pages lookup; regular calling and Google Phone caller ID still work."
+    },
+    {
+      "id": "com.xiaomi.mipicks",
+      "name": "GetApps (Xiaomi App Store)",
+      "category": "Duplicate Apps",
+      "tier": "safe",
+      "does": "Xiaomi's secondary app store that pushes app recommendation notifications.",
+      "breaks": "Stops GetApps updates/promos; Play Store handles all normal app updates."
+    },
+    {
+      "id": "com.xiaomi.glgm",
+      "name": "Xiaomi Games",
+      "category": "Bloatware",
+      "tier": "safe",
+      "does": "Preinstalled Xiaomi game storefront and promotional launcher.",
+      "breaks": "Nothing; installed games continue working normally."
+    },
+    {
+      "id": "com.xiaomi.payment",
+      "name": "Mi Coin / Xiaomi Payment",
+      "category": "Bloatware",
+      "tier": "safe",
+      "does": "Xiaomi digital currency service for MIUI Themes and Xiaomi services.",
+      "breaks": "Only breaks paid Mi Coin purchases in Xiaomi's store."
+    },
+    {
+      "id": "com.mi.globalminusscreen",
+      "name": "App Vault",
+      "category": "Ads",
+      "tier": "recommended",
+      "does": "Swipe-left home feed with news cards, widgets, and sponsored widgets.",
+      "breaks": "Removes App Vault swipe-left screen (or switch to Google Discover in launcher settings)."
+    },
+    {
+      "id": "com.mi.globalbrowser",
+      "name": "Mi Browser",
+      "category": "Duplicate Apps",
+      "tier": "recommended",
+      "does": "Preinstalled Xiaomi web browser with news feed and push ads.",
+      "breaks": "Removes Mi Browser; use Chrome, Firefox, or Brave instead."
+    },
+    {
+      "id": "com.miui.videoplayer",
+      "name": "Mi Video",
+      "category": "Duplicate Apps",
+      "tier": "recommended",
+      "does": "Ad-supported Xiaomi video player and short-video aggregator.",
+      "breaks": "Removes Mi Video; Gallery still plays videos or use VLC/MX Player."
+    },
+    {
+      "id": "com.miui.player",
+      "name": "Mi Music",
+      "category": "Duplicate Apps",
+      "tier": "recommended",
+      "does": "Ad-supported Xiaomi music player and streaming tab.",
+      "breaks": "Removes Mi Music; use any local or streaming music app."
+    },
+    {
+      "id": "com.xiaomi.midrop",
+      "name": "ShareMe",
+      "category": "Duplicate Apps",
+      "tier": "recommended",
+      "does": "Xiaomi Wi-Fi file transfer app.",
+      "breaks": "Removes ShareMe; Android Quick Share remains available."
+    },
+    {
+      "id": "com.miui.compass",
+      "name": "Mi Compass",
+      "category": "Bloatware",
+      "tier": "recommended",
+      "does": "Preinstalled compass and spirit level app.",
+      "breaks": "Removes standalone compass app."
+    },
+    {
+      "id": "com.miui.notes",
+      "name": "Mi Notes",
+      "category": "Duplicate Apps",
+      "tier": "recommended",
+      "does": "Preinstalled Xiaomi Notes app.",
+      "breaks": "Removes Mi Notes; back up any existing notes before removing."
+    },
+    {
+      "id": "com.xiaomi.joyose",
+      "name": "Joyose",
+      "category": "Trackers/Telemetry",
+      "tier": "advanced",
+      "does": "Handles cloud game tuning profiles, push tracking, and thermal rules on MIUI/HyperOS.",
+      "breaks": "Removes Joyose cloud tracking, though some Game Turbo features rely on it."
+    },
+    {
+      "id": "com.miui.cloudservice",
+      "name": "Xiaomi Cloud",
+      "category": "Bloatware",
+      "tier": "advanced",
+      "does": "Xiaomi Cloud photo, message, and device sync service.",
+      "breaks": "Breaks Xiaomi Cloud backup/sync and Find Device cloud features; do NOT remove if using Xiaomi Find Device."
+    },
+    {
+      "id": "com.miui.cloudbackup",
+      "name": "Xiaomi Cloud Backup",
+      "category": "Bloatware",
+      "tier": "advanced",
+      "does": "Automated device settings backup to Xiaomi Cloud.",
+      "breaks": "Disables Xiaomi Cloud backups."
+    }
+  ]
+}

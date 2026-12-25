@@ -1,0 +1,184 @@
+{
+  "preset": "google",
+  "title": "Google Telemetry, Ads & Optional Apps",
+  "oem": ["google", "pixel", "all"],
+  "description": "Google Privacy Sandbox ad services, telemetry agents, and optional preloaded Google apps. Core Play Services and Play Store are never included.",
+  "packages": [
+    {
+      "id": "com.google.android.adservices.api",
+      "name": "Google AdServices API",
+      "category": "Ads",
+      "tier": "safe",
+      "does": "Provides Android Privacy Sandbox APIs for ad measurement and topics.",
+      "breaks": "Stops Privacy Sandbox ad targeting/measurement; normal apps run unaffected."
+    },
+    {
+      "id": "com.google.mainline.adservices",
+      "name": "Google AdServices Mainline Module",
+      "category": "Ads",
+      "tier": "safe",
+      "does": "Modular Google AdServices component used for interest-based ad profiling.",
+      "breaks": "Stops Privacy Sandbox ad profiling; apps fall back to non-personalized ads."
+    },
+    {
+      "id": "com.google.android.ondevicepersonalization.services",
+      "name": "On-Device Personalization Services",
+      "category": "Ads",
+      "tier": "safe",
+      "does": "Builds local ad personalization profiles for AdServices APIs.",
+      "breaks": "Disables on-device ad personalization; no impact on regular apps."
+    },
+    {
+      "id": "com.google.android.feedback",
+      "name": "Google Play Feedback Agent",
+      "category": "Trackers/Telemetry",
+      "tier": "safe",
+      "does": "Uploads app crash diagnostics and feedback reports to Google.",
+      "breaks": "Disables 'Send feedback' upload prompts; apps and Play Store work normally."
+    },
+    {
+      "id": "com.google.android.federatedcompute",
+      "name": "Google Federated Compute",
+      "category": "Trackers/Telemetry",
+      "tier": "safe",
+      "does": "Background federated learning telemetry client for Google services.",
+      "breaks": "Stops background federated model uploads; core Google apps work normally."
+    },
+    {
+      "id": "com.google.android.gms.location.history",
+      "name": "Google Location History Stub",
+      "category": "Trackers/Telemetry",
+      "tier": "safe",
+      "does": "Legacy empty stub package for Google Location History.",
+      "breaks": "Nothing; Google Maps Timeline runs locally inside Google Maps/GMS."
+    },
+    {
+      "id": "com.google.android.apps.wellbeing",
+      "name": "Digital Wellbeing",
+      "category": "Bloatware",
+      "tier": "recommended",
+      "does": "Tracks screen time, app timers, Focus mode, and Bedtime mode.",
+      "breaks": "Removes Digital Wellbeing dashboard and app usage timers."
+    },
+    {
+      "id": "com.google.android.videos",
+      "name": "Google TV (Play Movies)",
+      "category": "Bloatware",
+      "tier": "recommended",
+      "does": "Preinstalled Google TV / movie rental streaming app.",
+      "breaks": "Removes Google TV app; reinstallable from Google Play Store."
+    },
+    {
+      "id": "com.google.android.apps.youtube.music",
+      "name": "YouTube Music",
+      "category": "Bloatware",
+      "tier": "recommended",
+      "does": "Preinstalled YouTube Music client.",
+      "breaks": "Removes YouTube Music; reinstallable from Google Play Store."
+    },
+    {
+      "id": "com.google.android.apps.tachyon",
+      "name": "Google Meet (Duo)",
+      "category": "Duplicate Apps",
+      "tier": "recommended",
+      "does": "Preinstalled Google Meet video calling app.",
+      "breaks": "Removes Google Meet app and integrated Meet video call shortcuts."
+    },
+    {
+      "id": "com.google.android.apps.magazines",
+      "name": "Google News",
+      "category": "Bloatware",
+      "tier": "recommended",
+      "does": "Preinstalled Google News aggregator app.",
+      "breaks": "Removes Google News; reinstallable from Google Play Store."
+    },
+    {
+      "id": "com.google.android.apps.books",
+      "name": "Google Play Books",
+      "category": "Bloatware",
+      "tier": "recommended",
+      "does": "Preinstalled Google e-book and audiobook reader.",
+      "breaks": "Removes Play Books; reinstallable from Google Play Store."
+    },
+    {
+      "id": "com.google.android.apps.podcasts",
+      "name": "Google Podcasts",
+      "category": "Bloatware",
+      "tier": "recommended",
+      "does": "Deprecated preinstalled Google Podcasts stub.",
+      "breaks": "Nothing; service has migrated to YouTube Music."
+    },
+    {
+      "id": "com.google.android.apps.subscriptions.red",
+      "name": "Google One",
+      "category": "Bloatware",
+      "tier": "recommended",
+      "does": "Google One subscription management and cloud backup companion.",
+      "breaks": "Removes Google One app; standard Android backup in Settings still works."
+    },
+    {
+      "id": "com.google.android.apps.googleassistant",
+      "name": "Google Assistant Shortcut App",
+      "category": "Bloatware",
+      "tier": "recommended",
+      "does": "Dedicated launcher icon/wrapper for Google Assistant.",
+      "breaks": "Removes standalone Assistant icon; Google App still handles Assistant if installed."
+    },
+    {
+      "id": "com.google.android.youtube",
+      "name": "YouTube",
+      "category": "Bloatware",
+      "tier": "recommended",
+      "does": "Preinstalled official YouTube app.",
+      "breaks": "Removes YouTube app; watch via browser or reinstall from Play Store."
+    },
+    {
+      "id": "com.android.chrome",
+      "name": "Google Chrome",
+      "category": "Duplicate Apps",
+      "tier": "recommended",
+      "does": "Preinstalled Google Chrome web browser.",
+      "breaks": "Removes Chrome. Ensure com.google.android.webview is installed first so in-app WebViews do not break."
+    },
+    {
+      "id": "com.google.android.apps.turbo",
+      "name": "Device Health Services",
+      "category": "Trackers/Telemetry",
+      "tier": "advanced",
+      "does": "Predicts remaining battery life and manages Adaptive Brightness/Battery helpers.",
+      "breaks": "Battery percentage time-remaining estimates and learned brightness curves reset."
+    },
+    {
+      "id": "com.google.android.partnersetup",
+      "name": "Google Partner Setup",
+      "category": "Carrier/Partner",
+      "tier": "advanced",
+      "does": "Coordinates OEM/partner provisioning with Google Mobile Services.",
+      "breaks": "Usually harmless after initial setup, though some Google/OEM promos rely on it."
+    },
+    {
+      "id": "com.google.android.projection.gearhead",
+      "name": "Android Auto",
+      "category": "Bloatware",
+      "tier": "advanced",
+      "does": "Car dashboard projection service for Android Auto.",
+      "breaks": "Completely breaks Android Auto car head-unit connectivity if removed."
+    },
+    {
+      "id": "com.google.android.googlequicksearchbox",
+      "name": "Google App (Search / Discover / Assistant)",
+      "category": "Bloatware",
+      "tier": "advanced",
+      "does": "Provides Google Search bar, Discover feed, Google Lens, and Google Assistant.",
+      "breaks": "Breaks Google Assistant, home screen search widget, Google Lens, and Discover feed."
+    },
+    {
+      "id": "com.google.ar.core",
+      "name": "Google Play Services for AR",
+      "category": "Bloatware",
+      "tier": "advanced",
+      "does": "Augmented reality runtime (ARCore) for camera/AR apps.",
+      "breaks": "Breaks AR features in Maps Live View, Measure, and AR games."
+    }
+  ]
+}

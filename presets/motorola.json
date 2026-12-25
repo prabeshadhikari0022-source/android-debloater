@@ -1,0 +1,72 @@
+{
+  "preset": "motorola",
+  "title": "Motorola Debloat",
+  "oem": ["motorola", "moto"],
+  "description": "Motorola promotional app installers, feedback agents, demo stubs, and optional Moto helper apps.",
+  "packages": [
+    {
+      "id": "com.motorola.demo",
+      "name": "Motorola Retail Demo",
+      "category": "Bloatware",
+      "tier": "safe",
+      "does": "In-store retail demo loop controller.",
+      "breaks": "Nothing on normal consumer phones."
+    },
+    {
+      "id": "com.motorola.appdirect",
+      "name": "Moto App Box / Recommendations",
+      "category": "Ads",
+      "tier": "safe",
+      "does": "Recommends and pushes partner apps onto Motorola devices.",
+      "breaks": "Stops Motorola partner app recommendation prompts."
+    },
+    {
+      "id": "com.motorola.brapps",
+      "name": "Motorola Partner Apps Stub",
+      "category": "Carrier/Partner",
+      "tier": "safe",
+      "does": "Regional partner app installer helper.",
+      "breaks": "Stops partner app bundles."
+    },
+    {
+      "id": "com.motorola.ccc.notification",
+      "name": "Motorola Notifications",
+      "category": "Trackers/Telemetry",
+      "tier": "safe",
+      "does": "Motorola surveys, promo notifications, and feedback prompts.",
+      "breaks": "Stops Motorola marketing/survey notifications."
+    },
+    {
+      "id": "com.motorola.motocare",
+      "name": "Moto Care",
+      "category": "Trackers/Telemetry",
+      "tier": "safe",
+      "does": "Device telemetry and warranty diagnostics collector.",
+      "breaks": "Stops Moto Care background diagnostics."
+    },
+    {
+      "id": "com.motorola.help",
+      "name": "Device Help",
+      "category": "Bloatware",
+      "tier": "recommended",
+      "does": "Motorola troubleshooting and support FAQ app.",
+      "breaks": "Removes Device Help app."
+    },
+    {
+      "id": "com.motorola.spaces",
+      "name": "Family Space",
+      "category": "Bloatware",
+      "tier": "recommended",
+      "does": "Kid-friendly restricted launcher space.",
+      "breaks": "Removes Family Space parental profile."
+    },
+    {
+      "id": "com.motorola.gamemode",
+      "name": "Moto Gametime",
+      "category": "Bloatware",
+      "tier": "recommended",
+      "does": "In-game sidebar and notification blocker.",
+      "breaks": "Removes Moto Gametime overlay."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# User device data, backups, plans, and logs (never commit personal device serials/logs)
+backups/
+reports/
+plans/
+*.backup.txt
+*.scan.json
+*.plan.json
+*.results.json
+restore_*.sh
+debloat_backup_*.txt
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo

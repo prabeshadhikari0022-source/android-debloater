@@ -1,0 +1,88 @@
+{
+  "preset": "vivo",
+  "title": "Vivo / iQOO (Funtouch OS & OriginOS) Debloat",
+  "oem": ["vivo", "iqoo"],
+  "description": "Vivo App Store, V-Appstore promos, Jovi/HiBoard feed, telemetry daemons, and duplicate Vivo media/browser apps.",
+  "packages": [
+    {
+      "id": "com.vivo.userexperienceplan",
+      "name": "Vivo User Experience Program",
+      "category": "Trackers/Telemetry",
+      "tier": "safe",
+      "does": "Collects ROM usage statistics and diagnostics for Vivo.",
+      "breaks": "Stops usage telemetry reporting."
+    },
+    {
+      "id": "com.vivo.daemonService",
+      "name": "Vivo Daemon Service",
+      "category": "Trackers/Telemetry",
+      "tier": "safe",
+      "does": "Background telemetry and diagnostic log helper.",
+      "breaks": "Stops background diagnostic log collection."
+    },
+    {
+      "id": "com.vivo.hiboard",
+      "name": "Vivo HiBoard / Smart Launcher Feed",
+      "category": "Ads",
+      "tier": "safe",
+      "does": "Swipe-left home feed displaying news, shortcuts, and ads.",
+      "breaks": "Removes HiBoard swipe-left page."
+    },
+    {
+      "id": "com.vivo.appstore",
+      "name": "V-Appstore",
+      "category": "Duplicate Apps",
+      "tier": "recommended",
+      "does": "Vivo's proprietary app store with app promotion notifications.",
+      "breaks": "Stops V-Appstore updates/promos; use Google Play Store instead."
+    },
+    {
+      "id": "com.vivo.browser",
+      "name": "Vivo Browser",
+      "category": "Duplicate Apps",
+      "tier": "recommended",
+      "does": "Preinstalled Vivo web browser with news notifications.",
+      "breaks": "Removes Vivo Browser; ensure Chrome, Firefox, or Brave is installed."
+    },
+    {
+      "id": "com.android.bbkmusic",
+      "name": "iMusic",
+      "category": "Duplicate Apps",
+      "tier": "recommended",
+      "does": "Preinstalled Vivo/BBK music player.",
+      "breaks": "Removes iMusic player."
+    },
+    {
+      "id": "com.vivo.easyshare",
+      "name": "EasyShare",
+      "category": "Duplicate Apps",
+      "tier": "recommended",
+      "does": "Vivo local Wi-Fi file and phone-clone transfer app.",
+      "breaks": "Removes EasyShare; Android Quick Share remains available."
+    },
+    {
+      "id": "com.vivo.game",
+      "name": "Vivo Game Center",
+      "category": "Bloatware",
+      "tier": "recommended",
+      "does": "Vivo game promotion storefront.",
+      "breaks": "Removes Vivo Game Center."
+    },
+    {
+      "id": "com.vivo.assistant",
+      "name": "Jovi Voice Assistant",
+      "category": "Bloatware",
+      "tier": "recommended",
+      "does": "Vivo's voice assistant.",
+      "breaks": "Removes Jovi Assistant."
+    },
+    {
+      "id": "com.bbk.theme",
+      "name": "iTheme",
+      "category": "Bloatware",
+      "tier": "advanced",
+      "does": "Vivo Themes, fonts, and lockscreen styles manager.",
+      "breaks": "Breaks changing themes, fonts, and lockscreen styles through iTheme."
+    }
+  ]
+}

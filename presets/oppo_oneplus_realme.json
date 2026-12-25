@@ -1,0 +1,264 @@
+{
+  "preset": "oppo_oneplus_realme",
+  "title": "OPPO / OnePlus / Realme (ColorOS, OxygenOS, Realme UI)",
+  "oem": ["oppo", "oneplus", "realme", "oplus"],
+  "description": "HeyTap Lockscreen Magazine, Hot Apps/Games, OAID ad tracking, Oplus diagnostic loggers (CrashBox, LogKit, Postman), and duplicate ColorOS apps.",
+  "packages": [
+    {
+      "id": "android.autoinstalls.config.oppo",
+      "name": "OPPO PlayAutoInstalls",
+      "category": "Carrier/Partner",
+      "tier": "safe",
+      "does": "Configures automatic download of OEM partner bloatware after setup/reset.",
+      "breaks": "Nothing; stops automatic partner app installs."
+    },
+    {
+      "id": "com.heytap.pictorial",
+      "name": "Lockscreen Magazine (Pictorial)",
+      "category": "Ads",
+      "tier": "safe",
+      "does": "Rotating lockscreen wallpaper feed with sponsored news and advertisements.",
+      "breaks": "Stops lockscreen magazine ads; your static lockscreen wallpaper remains intact."
+    },
+    {
+      "id": "com.oplus.stdid",
+      "name": "Oplus Standard ID (OAID)",
+      "category": "Ads",
+      "tier": "safe",
+      "does": "Generates an OEM anonymous advertising identifier (OAID) used by ad SDKs.",
+      "breaks": "Stops OAID ad tracking across OEM/partner apps."
+    },
+    {
+      "id": "com.nearme.instant.platform",
+      "name": "Instant App / Game Platform",
+      "category": "Ads",
+      "tier": "safe",
+      "does": "Background runtime for OPPO/Realme instant demo apps and game ads.",
+      "breaks": "Stops instant demo game ads; installed Play Store apps are unaffected."
+    },
+    {
+      "id": "com.opos.cs",
+      "name": "Hot Apps / Hot Games Folder",
+      "category": "Ads",
+      "tier": "safe",
+      "does": "Promotional 'Hot Apps' and 'Hot Games' recommendation stubs.",
+      "breaks": "Removes sponsored app promotion folders."
+    },
+    {
+      "id": "com.coloros.activation",
+      "name": "OPPO E-Warranty / Activation",
+      "category": "Trackers/Telemetry",
+      "tier": "safe",
+      "does": "Sends device activation and e-warranty registration telemetry to OPPO.",
+      "breaks": "Stops OEM activation card pings."
+    },
+    {
+      "id": "com.oplus.crashbox",
+      "name": "Oplus CrashBox",
+      "category": "Trackers/Telemetry",
+      "tier": "safe",
+      "does": "Captures crash dumps at boot and uploads failure logs to OEM servers.",
+      "breaks": "Crash dumps stay local rather than uploading to OPPO/OnePlus."
+    },
+    {
+      "id": "com.oplus.logkit",
+      "name": "Oplus LogKit",
+      "category": "Trackers/Telemetry",
+      "tier": "safe",
+      "does": "Engineering diagnostic and debug log capture suite.",
+      "breaks": "Stops engineering trace collection."
+    },
+    {
+      "id": "com.oplus.olc",
+      "name": "Oplus Log Core (OLC)",
+      "category": "Trackers/Telemetry",
+      "tier": "safe",
+      "does": "ColorOS background logging daemon.",
+      "breaks": "Stops background OLC log writing."
+    },
+    {
+      "id": "com.oplus.lfeh",
+      "name": "Oplus LFEH Logger",
+      "category": "Trackers/Telemetry",
+      "tier": "safe",
+      "does": "Background diagnostic logger component.",
+      "breaks": "Stops LFEH background log collection."
+    },
+    {
+      "id": "com.oplus.postmanservice",
+      "name": "Oplus Postman Service",
+      "category": "Trackers/Telemetry",
+      "tier": "safe",
+      "does": "Background service that uploads diagnostic logs and feedback payloads.",
+      "breaks": "Stops diagnostic log uploads to OEM servers."
+    },
+    {
+      "id": "com.oplus.powermonitor",
+      "name": "Oplus Power Monitor Logger",
+      "category": "Trackers/Telemetry",
+      "tier": "safe",
+      "does": "Logs and uploads thermal and power diagnostics.",
+      "breaks": "Battery settings and charging continue working normally."
+    },
+    {
+      "id": "com.oplus.statistics.rom",
+      "name": "User Experience Program (Oplus)",
+      "category": "Trackers/Telemetry",
+      "tier": "safe",
+      "does": "Collects ROM analytics and feature usage telemetry.",
+      "breaks": "Stops ROM analytics uploads."
+    },
+    {
+      "id": "com.nearme.statistics.rom",
+      "name": "User Experience Program (Legacy NearMe)",
+      "category": "Trackers/Telemetry",
+      "tier": "safe",
+      "does": "Legacy ColorOS ROM analytics service.",
+      "breaks": "Stops legacy ROM telemetry uploads."
+    },
+    {
+      "id": "com.oplus.location",
+      "name": "Oplus Regional Location Helper",
+      "category": "Trackers/Telemetry",
+      "tier": "safe",
+      "does": "OEM regional location telemetry service.",
+      "breaks": "Standard Android/Google GPS location continues working normally."
+    },
+    {
+      "id": "com.oplus.locationproxy",
+      "name": "Oplus Carrier Location Proxy",
+      "category": "Trackers/Telemetry",
+      "tier": "safe",
+      "does": "Extra carrier location reporting proxy.",
+      "breaks": "Standard GPS and Google Maps are unaffected."
+    },
+    {
+      "id": "com.daemon.shelper",
+      "name": "Shelper Telemetry Daemon",
+      "category": "Trackers/Telemetry",
+      "tier": "safe",
+      "does": "Background ColorOS diagnostic monitoring helper.",
+      "breaks": "Stops Shelper background tracking."
+    },
+    {
+      "id": "com.debug.loggerui",
+      "name": "MediaTek DebugLoggerUI",
+      "category": "Trackers/Telemetry",
+      "tier": "safe",
+      "does": "System network/Bluetooth/modem debug log recorder UI.",
+      "breaks": "Only needed for developer engineering traces."
+    },
+    {
+      "id": "com.mediatek.gnssdebugreport",
+      "name": "MediaTek GNSS Debug Report",
+      "category": "Trackers/Telemetry",
+      "tier": "safe",
+      "does": "Background GPS/GNSS debugging log collector.",
+      "breaks": "Normal GPS navigation is unaffected."
+    },
+    {
+      "id": "com.finshell.fin",
+      "name": "FinShell Pay",
+      "category": "Bloatware",
+      "tier": "safe",
+      "does": "Preinstalled regional fintech/loan promotional app on OPPO/Realme devices.",
+      "breaks": "Nothing unless you actively use FinShell Pay."
+    },
+    {
+      "id": "com.heytap.market",
+      "name": "HeyTap App Market",
+      "category": "Duplicate Apps",
+      "tier": "recommended",
+      "does": "OEM secondary app store that sends app promotion notifications.",
+      "breaks": "Stops App Market notifications; Google Play Store updates your apps."
+    },
+    {
+      "id": "com.oppo.market",
+      "name": "OPPO App Market",
+      "category": "Duplicate Apps",
+      "tier": "recommended",
+      "does": "Legacy OPPO app store.",
+      "breaks": "Use Google Play Store instead."
+    },
+    {
+      "id": "com.heytap.browser",
+      "name": "HeyTap Internet Browser",
+      "category": "Duplicate Apps",
+      "tier": "recommended",
+      "does": "Preinstalled ColorOS web browser with news feed.",
+      "breaks": "Removes stock browser; use Chrome, Firefox, or Brave instead."
+    },
+    {
+      "id": "com.coloros.browser",
+      "name": "ColorOS Browser",
+      "category": "Duplicate Apps",
+      "tier": "recommended",
+      "does": "Preinstalled ColorOS web browser.",
+      "breaks": "Removes stock browser; ensure another browser is installed."
+    },
+    {
+      "id": "com.heytap.music",
+      "name": "HeyTap Music",
+      "category": "Duplicate Apps",
+      "tier": "recommended",
+      "does": "Preinstalled OEM music player.",
+      "breaks": "Removes stock music app."
+    },
+    {
+      "id": "com.coloros.video",
+      "name": "ColorOS Video",
+      "category": "Duplicate Apps",
+      "tier": "recommended",
+      "does": "Preinstalled OEM video player.",
+      "breaks": "Removes standalone OEM video player; Photos/Gallery still plays videos."
+    },
+    {
+      "id": "com.oplus.games",
+      "name": "Oplus Games",
+      "category": "Bloatware",
+      "tier": "recommended",
+      "does": "Gaming hub and in-game overlay suite.",
+      "breaks": "Removes Game Space dashboard and in-game performance overlay."
+    },
+    {
+      "id": "com.nearme.gamecenter",
+      "name": "Game Center",
+      "category": "Bloatware",
+      "tier": "recommended",
+      "does": "OEM game store and promotional game notifications.",
+      "breaks": "Removes OEM Game Center."
+    },
+    {
+      "id": "com.oplus.shelf",
+      "name": "OnePlus / ColorOS Shelf",
+      "category": "Bloatware",
+      "tier": "recommended",
+      "does": "Swipe-down/left card dashboard widget hub.",
+      "breaks": "Disables Shelf widget panel."
+    },
+    {
+      "id": "com.oneplus.brickmode",
+      "name": "Zen Space / Zen Mode",
+      "category": "Bloatware",
+      "tier": "recommended",
+      "does": "Focus timer mode that temporarily locks phone usage.",
+      "breaks": "Removes Zen Space focus mode."
+    },
+    {
+      "id": "com.heytap.cloud",
+      "name": "HeyTap Cloud",
+      "category": "Bloatware",
+      "tier": "advanced",
+      "does": "OPPO/Realme/OnePlus cloud storage and device backup service.",
+      "breaks": "Breaks HeyTap Cloud photo/contacts sync and cloud backup."
+    },
+    {
+      "id": "com.oplus.apprecover",
+      "name": "System App Recover",
+      "category": "Bloatware",
+      "tier": "advanced",
+      "does": "Settings UI allowing you to reinstall deleted preloaded OEM apps on-device.",
+      "breaks": "Removes Settings > Recover uninstalled system apps menu (ADB restore still works)."
+    }
+  ]
+}

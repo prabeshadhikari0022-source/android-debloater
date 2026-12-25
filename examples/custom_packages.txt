@@ -1,0 +1,9 @@
+# Example custom package list for `android-debloater` or `scripts/debloat.sh`
+# One Android package ID per line; comments starting with `#` are ignored.
+# Accepts optional `package:` prefix from `adb shell pm list packages`.
+
+com.facebook.appmanager
+com.facebook.services
+com.facebook.system
+com.heytap.pictorial
+com.miui.msa.global
